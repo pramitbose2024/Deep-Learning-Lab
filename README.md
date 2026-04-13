@@ -7,6 +7,18 @@ This repository is designed to **build strong fundamentals**, **showcase practic
 
 ## 🧠 Projects Overview
 
+
+### 📝 NLP Project
+
+Covers modern Natural Language Processing techniques:
+
+* Text classification (e.g., spam detection)
+* Embeddings (Word2Vec, BERT, etc.)
+* Semantic similarity & search
+* Transformer-based models
+
+> Tools: Hugging Face Transformers, scikit-learn, NLTK
+
 ### 📸 Computer Vision Project
 
 Focuses on visual understanding tasks such as:
@@ -19,15 +31,4 @@ Focuses on visual understanding tasks such as:
 > Tools: PyTorch / TensorFlow, OpenCV, torchvision
 
 ---
-
-### 📝 NLP Project
-
-Covers modern Natural Language Processing techniques:
-
-* Text classification (e.g., spam detection)
-* Embeddings (Word2Vec, BERT, etc.)
-* Semantic similarity & search
-* Transformer-based models
-
-> Tools: Hugging Face Transformers, scikit-learn, NLTK
 
